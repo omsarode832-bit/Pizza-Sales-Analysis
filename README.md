@@ -102,7 +102,7 @@ Business Insights
 * Data Visualization
 * Business Intelligence
 
-##👤 Author
+👤 Author
 
 Om Kailas Sarode
 
